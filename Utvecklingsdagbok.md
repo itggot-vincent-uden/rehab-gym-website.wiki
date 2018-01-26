@@ -11,3 +11,17 @@
 ## Vad ska du göra nästa gång?
 
 * Jag ska börja med hemsidan, (basic html och css)
+
+# 2018-01-26
+## Vad har jag gjort idag?
+
+* Jobbat på stilguiden
+* Skrivit grundläggande html och css
+
+## Vad har jag lärt mig?
+
+* Hur man förstorar och förminskar bilder automatiskt
+
+## Vad ska jag göra nästa gång?
+
+* Jag ska fortsätta med hemsidan och förhoppningsvis börja på en till sida
