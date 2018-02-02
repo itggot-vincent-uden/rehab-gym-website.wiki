@@ -1,3 +1,20 @@
+# 2018-02-02
+## Vad har jag gjort idag?
+
+* Lagt till meny-knapp
+* Börjat på meny
+* Bytt logga
+* Lagt till artiklar
+
+## Vad har jag lärt mig?
+
+* Position: fixed
+* Class-ändringar med javascript
+
+## Vad ska jag göra nästa gång?
+
+* Göra klart menyn och footer
+
 # 2018-01-26
 ## Vad har jag gjort idag?
 
