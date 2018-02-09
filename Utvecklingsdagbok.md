@@ -1,3 +1,20 @@
+# 2018-02-09
+## Vad har jag gjort idag?
+
+* Lagt till transitions
+* Lagt till saker i menyn
+* Stylat menyn
+
+## Vad har jag lärt mig?
+
+* onclick events
+* positionera grejer med left: osv.
+
+## Vad ska jag göra nästa gång?
+
+* Göra klart menyn
+* Footer
+
 # 2018-02-02
 ## Vad har jag gjort idag?
 
