@@ -1,3 +1,17 @@
+# 2018-03-02
+## Vad har jag gjort idag?
+
+* Fixat två sidor
+* Börjat anpassa för datorer
+
+## Vad har du lärt/vad var svårt?
+
+* Lite css tricks
+
+## Vad ska du göra nästa gång?
+
+* Anpassa klart till datorn
+
 # 2018-02-09
 ## Vad har jag gjort idag?
 
