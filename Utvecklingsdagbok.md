@@ -1,3 +1,19 @@
+# 2018-03-16
+## Vad har jag gjort idag?
+
+* Ändrat sidan så att den använder stasis och sass
+* Fixat problem som uppstod vid ändringen
+
+## Vad har du lärt dig?
+
+* Använda statis och sass på ett mer effektivt sätt
+* Lite regex
+
+## Vad ska jag göra nästa gång?
+
+* Fortsätta konverteringen
+* Redigera bilder
+
 # 2018-03-02
 ## Vad har jag gjort idag?
 
